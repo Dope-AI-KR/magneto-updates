@@ -10,7 +10,7 @@ Magneto runs on Apple silicon and Intel Macs with macOS 13 or later. Magneto Dis
 
 1. Quit any running copy of Magneto.
 2. Unzip the download and move Magneto to Applications. Replace the older copy if prompted.
-3. Open Magneto. Allow Accessibility access in System Settings to use window shortcuts.
+3. Open Magneto. To use window shortcuts, allow Magneto in **System Settings → Privacy & Security**. Depending on your macOS version, the pane is called **System & App Protection Override** or **Accessibility**.
 
 ## Update
 
