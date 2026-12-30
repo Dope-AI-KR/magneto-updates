@@ -2,7 +2,7 @@
 
 Magneto manages windows with keyboard shortcuts and drag snapping. It can also extend or mirror your Mac display to compatible receivers.
 
-[Download Magneto 1.1.0 (build 33)](https://github.com/Dope-AI-KR/magneto-updates/releases/download/v1.1.0-33/Magneto-33.zip) · [All releases and source archives](https://github.com/Dope-AI-KR/magneto-updates/releases)
+[Download Magneto 1.1.0 (build 34)](https://github.com/Dope-AI-KR/magneto-updates/releases/download/v1.1.0-34/Magneto-34.zip) · [All releases and source archives](https://github.com/Dope-AI-KR/magneto-updates/releases)
 
 ## Install
 
@@ -14,7 +14,7 @@ Magneto runs on Apple silicon and Intel Macs with macOS 13 or later. Magneto Dis
 
 ## Update
 
-Build 33 is the first release with in-app updates. Install it once if you have an earlier version. Magneto checks daily while running. Choose **Update and Restart** to install the next release or **Later** to defer it. To check manually, open Magneto in the menu bar and choose **Check for Updates…**.
+If you have build 32 or earlier, install the latest version once to enable in-app updates. Magneto checks daily while running. Choose **Update and Restart** to install the next release or **Later** to defer it. To check manually, open Magneto in the menu bar and choose **Check for Updates…**.
 
 ## Source and notices
 
