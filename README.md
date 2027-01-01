@@ -2,7 +2,7 @@
 
 Magneto manages windows with keyboard shortcuts and drag snapping. It can also extend or mirror your Mac display to compatible receivers.
 
-[Download Magneto 1.1.0 (build 34)](https://github.com/Dope-AI-KR/magneto-updates/releases/download/v1.1.0-34/Magneto-34.zip) · [All releases and source archives](https://github.com/Dope-AI-KR/magneto-updates/releases)
+[Download Magneto 1.1.0 (build 35)](https://github.com/Dope-AI-KR/magneto-updates/releases/download/v1.1.0-35/Magneto-35.zip) · [All releases and source archives](https://github.com/Dope-AI-KR/magneto-updates/releases)
 
 ## Install
 
